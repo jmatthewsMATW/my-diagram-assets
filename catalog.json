@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
   "meta": {
-    "publishedAt": "2026-11-17T21:18:03.221Z",
-    "version": "2026.11.17-1518",
+    "publishedAt": "2026-11-24T17:23:11.739Z",
+    "version": "2026.11.24-1123",
     "audience": "internal"
   },
   "products": [
@@ -7942,7 +7942,7 @@
       "leadTime": "3 weeks",
       "bomOrder": "100",
       "specs": "INK,ACCUSCAN,BLUE,500ML",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/jmatthewsMATW/my-diagram-assets/main/assets/PIJBlueHalf.png",
       "warning": "",
       "notes": ""
     },
@@ -7959,7 +7959,7 @@
       "leadTime": "2 days",
       "bomOrder": "100",
       "specs": "INK,ACCUSCAN,RED,500ML",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/jmatthewsMATW/my-diagram-assets/main/assets/PIJRedHalf.png",
       "warning": "",
       "notes": ""
     },
@@ -7976,7 +7976,7 @@
       "leadTime": "2 days",
       "bomOrder": "100",
       "specs": "INK,ACCUSCAN II,BLACK,1L",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/jmatthewsMATW/my-diagram-assets/main/assets/PIJBlack1L.png",
       "warning": "",
       "notes": ""
     },
@@ -7993,7 +7993,7 @@
       "leadTime": "2 days",
       "bomOrder": "100",
       "specs": "INK,ACCUSCAN II,BLACK,500ML",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/jmatthewsMATW/my-diagram-assets/main/assets/PIJBlackHalf.png",
       "warning": "",
       "notes": ""
     },
@@ -8010,7 +8010,7 @@
       "leadTime": "3 weeks",
       "bomOrder": "100",
       "specs": "INK,EASYCODE,BLACK,500ML",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/jmatthewsMATW/my-diagram-assets/main/assets/PIJBlackHalf.png",
       "warning": "",
       "notes": ""
     },
@@ -8027,7 +8027,7 @@
       "leadTime": "3 weeks",
       "bomOrder": "100",
       "specs": "INK,EASYCODE,BLACK,1L",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/jmatthewsMATW/my-diagram-assets/main/assets/PIJBlack1L.png",
       "warning": "",
       "notes": ""
     },
@@ -8044,7 +8044,7 @@
       "leadTime": "3 weeks",
       "bomOrder": "100",
       "specs": "INK,EASYCODE,GREEN,500ML",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/jmatthewsMATW/my-diagram-assets/main/assets/PIJGreenHalf.png",
       "warning": "",
       "notes": ""
     },
@@ -8061,7 +8061,7 @@
       "leadTime": "3 weeks",
       "bomOrder": "100",
       "specs": "INK,EASYCODE,BLUE,500ML",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/jmatthewsMATW/my-diagram-assets/main/assets/PIJBlueHalf.png",
       "warning": "",
       "notes": ""
     },
@@ -8078,7 +8078,7 @@
       "leadTime": "3 weeks",
       "bomOrder": "100",
       "specs": "INK,EASYCODE,RED,500ML",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/jmatthewsMATW/my-diagram-assets/main/assets/PIJRedHalf.png",
       "warning": "",
       "notes": ""
     },
@@ -8095,7 +8095,7 @@
       "leadTime": "3 weeks",
       "bomOrder": "110",
       "specs": "CLEANER,ACCUSCAN,FLUSHING SOLUTION,500ML",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/jmatthewsMATW/my-diagram-assets/main/assets/PIJFlushing.png",
       "warning": "",
       "notes": ""
     },

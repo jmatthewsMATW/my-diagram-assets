@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
   "meta": {
-    "publishedAt": "2026-11-24T17:23:11.739Z",
-    "version": "2026.11.24-1123",
+    "publishedAt": "2026-12-04T21:49:22.260Z",
+    "version": "2026.12.04-1549",
     "audience": "channel"
   },
   "products": [
@@ -709,7 +709,7 @@
     {
       "id": "41039350",
       "name": "Ethernet switch - 5 Port",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Select",
       "category": "Communication",
       "subCategory": "Ethernet Switch",
       "subCategory2": "",
@@ -723,7 +723,7 @@
     {
       "id": "41039351",
       "name": "Ethernet switch - 8 Port",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Select",
       "category": "Communication",
       "subCategory": "Ethernet Switch",
       "subCategory2": "",
@@ -737,7 +737,7 @@
     {
       "id": "41039439",
       "name": "Ethernet Cable - 100'",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Select",
       "category": "Communication",
       "subCategory": "Ethernet Cables",
       "subCategory2": "",
@@ -751,7 +751,7 @@
     {
       "id": "41043583",
       "name": "Stylus for MPERIA® 12\" and 15\" Controllers",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, TIJ Select",
       "category": "Controller",
       "subCategory": "Parts",
       "subCategory2": "",
@@ -765,7 +765,7 @@
     {
       "id": "41038456",
       "name": "MPERIA® Vesa Mount Bracket",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Select",
       "category": "Controller",
       "subCategory": "8\", 12\", 15\"",
       "subCategory2": "Mounting",
@@ -779,7 +779,7 @@
     {
       "id": "41038875",
       "name": "MPERIA® Controller VESA Table Top Stand",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, TIJ Select",
       "category": "Controller",
       "subCategory": "Mounting",
       "subCategory2": "",
@@ -793,7 +793,7 @@
     {
       "id": "41039409",
       "name": "MPERIA® Controller VESA Arm Wall Mount",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, TIJ Select",
       "category": "Controller",
       "subCategory": "Mounting",
       "subCategory2": "",
@@ -807,7 +807,7 @@
     {
       "id": "41039410",
       "name": "MPERIA® 8\" VESA Desk Mount",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Select",
       "category": "Controller",
       "subCategory": "8\"",
       "subCategory2": "Mounting",
@@ -821,7 +821,7 @@
     {
       "id": "41039352",
       "name": "Ethernet Switch - Power Supply",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Select",
       "category": "Communication",
       "subCategory": "Ethernet Switch",
       "subCategory2": "",
@@ -835,7 +835,7 @@
     {
       "id": "41062095",
       "name": "Power Supply for MPERIA® 7\", 12\", & 15\" Controllers",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, TIJ Select",
       "category": "Controller",
       "subCategory": "Parts",
       "subCategory2": "",
@@ -849,7 +849,7 @@
     {
       "id": "41200245",
       "name": "Power Supply for MPERIA® 8\" Controller",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, TIJ Select",
       "category": "Controller",
       "subCategory": "Parts",
       "subCategory2": "",
@@ -863,7 +863,7 @@
     {
       "id": "41057666",
       "name": "MPERIA® Standard Enclosed",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Select",
       "category": "Controller",
       "subCategory": "12\"",
       "subCategory2": "",
@@ -877,7 +877,7 @@
     {
       "id": "41204972",
       "name": "MPERIA® Standard",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Select",
       "category": "Controller",
       "subCategory": "12\"",
       "subCategory2": "",
@@ -891,7 +891,7 @@
     {
       "id": "41036089",
       "name": "MPERIA® Harsh Environment (HE)",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Select",
       "category": "Controller",
       "subCategory": "15\"",
       "subCategory2": "",
@@ -905,7 +905,7 @@
     {
       "id": "71216721",
       "name": "MPERIA® 8\"",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, TIJ Select",
       "category": "Controller",
       "subCategory": "8\"",
       "subCategory2": "",
@@ -919,7 +919,7 @@
     {
       "id": "41216023",
       "name": "MPERIA® OEM Advanced",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Select",
       "category": "Controller",
       "subCategory": "OEM",
       "subCategory2": "",
@@ -933,7 +933,7 @@
     {
       "id": "86002041",
       "name": "MPERIA® Standard Expand",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Select",
       "category": "Controller",
       "subCategory": "12\", 15\"",
       "subCategory2": "License",
@@ -947,7 +947,7 @@
     {
       "id": "86002042",
       "name": "MPERIA® Portal",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Select",
       "category": "Controller",
       "subCategory": "12\", 15\"",
       "subCategory2": "License",
@@ -961,7 +961,7 @@
     {
       "id": "86002043",
       "name": "MPERIA® Select",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Select",
       "category": "Controller",
       "subCategory": "12\", 15\"",
       "subCategory2": "License",
@@ -975,7 +975,7 @@
     {
       "id": "86002292",
       "name": "MPERIA® 8\" Expand",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Select",
       "category": "Controller",
       "subCategory": "8\"",
       "subCategory2": "License",
@@ -989,7 +989,7 @@
     {
       "id": "86002294",
       "name": "MPERIA® Connect",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Select",
       "category": "Controller",
       "subCategory": "12\", 15\"",
       "subCategory2": "License",
@@ -1003,7 +1003,7 @@
     {
       "id": "86002295",
       "name": "MPERIA® Base",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Select",
       "category": "Controller",
       "subCategory": "12\", 15\"",
       "subCategory2": "License",
@@ -1017,7 +1017,7 @@
     {
       "id": "86002296",
       "name": "MPERIA® App",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Select",
       "category": "Controller",
       "subCategory": "12\", 15\"",
       "subCategory2": "License",
@@ -1031,7 +1031,7 @@
     {
       "id": "86003040",
       "name": "MPERIA® netFolder & App License Keys",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Select",
       "category": "Controller",
       "subCategory": "12\", 15\"",
       "subCategory2": "License",
@@ -1045,7 +1045,7 @@
     {
       "id": "41037762",
       "name": "Ethernet Cable - 7'",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Core",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Core, TIJ Select",
       "category": "Communication",
       "subCategory": "Ethernet Cables",
       "subCategory2": "",
@@ -1059,7 +1059,7 @@
     {
       "id": "41037763",
       "name": "Ethernet Cable - 14'",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Core",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Core, TIJ Select",
       "category": "Communication",
       "subCategory": "Ethernet Cables",
       "subCategory2": "",
@@ -1073,7 +1073,7 @@
     {
       "id": "41037764",
       "name": "Ethernet Cable - 25'",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Core",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Core, TIJ Select",
       "category": "Communication",
       "subCategory": "Ethernet Cables",
       "subCategory2": "",
@@ -1087,7 +1087,7 @@
     {
       "id": "41037779",
       "name": "Ethernet Cable - 75'",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Core",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Core, TIJ Select",
       "category": "Communication",
       "subCategory": "Ethernet Cables",
       "subCategory2": "",
@@ -1101,7 +1101,7 @@
     {
       "id": "41205003",
       "name": "Ethernet Cable - 1 Meter",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Core",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Core, TIJ Select",
       "category": "Communication",
       "subCategory": "Ethernet Cables",
       "subCategory2": "",
@@ -1115,7 +1115,7 @@
     {
       "id": "41201710",
       "name": "Power Supply Cable for PoE",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Select",
       "category": "Controller",
       "subCategory": "8\"",
       "subCategory2": "",
@@ -1129,7 +1129,7 @@
     {
       "id": "41235963",
       "name": "MPERIA® 8\" VESA Wall Mount",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Select",
       "category": "Controller",
       "subCategory": "8\"",
       "subCategory2": "Mounting",
@@ -9922,6 +9922,328 @@
       "warning": "",
       "notes": "",
       "image": ""
+    },
+    {
+      "id": "41245898",
+      "name": "ACCESSOR, TIJ SELECT, ST1000, MINI SENSR",
+      "productLine": "TIJ Select",
+      "category": "Peripheral",
+      "subCategory": "Trigger",
+      "subCategory2": "",
+      "specs": "ACCESSOR, TIJ SELECT, ST1000, MINI SENSR",
+      "leadTime": "2 Days",
+      "image": "",
+      "notes": "",
+      "warning": "",
+      "bomOrder": "61"
+    },
+    {
+      "id": "41246157",
+      "name": "ACCESSORY, TIJ SELECT, ST1000, 2PH NOZZLE CLIP",
+      "productLine": "TIJ Select",
+      "category": "Accessories",
+      "subCategory": "Nozzle Clips",
+      "subCategory2": "",
+      "specs": "ACCESSORY, TIJ SELECT, ST1000, 2PH NOZZLE CLIP",
+      "leadTime": "2 Days",
+      "image": "",
+      "notes": "",
+      "warning": "",
+      "bomOrder": "64"
+    },
+    {
+      "id": "41246154",
+      "name": "ACCESSORY, TIJ SELECT, ST1000, 2PH SKI",
+      "productLine": "TIJ Select",
+      "category": "Accessories",
+      "subCategory": "Print Head Ski",
+      "subCategory2": "",
+      "specs": "ACCESSORY, TIJ SELECT, ST1000, 2PH SKI",
+      "leadTime": "2 Days",
+      "image": "",
+      "notes": "",
+      "warning": "",
+      "bomOrder": "65"
+    },
+    {
+      "id": "41246159",
+      "name": "ACCESSORY, TIJ SELECT, ST1000, 3PH NOZZLE CLIP",
+      "productLine": "TIJ Select",
+      "category": "Accessories",
+      "subCategory": "Nozzle Clips",
+      "subCategory2": "",
+      "specs": "ACCESSORY, TIJ SELECT, ST1000, 3PH NOZZLE CLIP",
+      "leadTime": "2 Days",
+      "image": "",
+      "notes": "",
+      "warning": "",
+      "bomOrder": "64"
+    },
+    {
+      "id": "41246155",
+      "name": "ACCESSORY, TIJ SELECT, ST1000, 3PH SKI",
+      "productLine": "TIJ Select",
+      "category": "Accessories",
+      "subCategory": "Print Head Ski",
+      "subCategory2": "",
+      "specs": "ACCESSORY, TIJ SELECT, ST1000, 3PH SKI",
+      "leadTime": "2 Days",
+      "image": "",
+      "notes": "",
+      "warning": "",
+      "bomOrder": "65"
+    },
+    {
+      "id": "41246220",
+      "name": "ACCESSORY, TIJ SELECT, ST1000, 4PH NOZZLE CLIP",
+      "productLine": "TIJ Select",
+      "category": "Accessories",
+      "subCategory": "Nozzle Clips",
+      "subCategory2": "",
+      "specs": "ACCESSORY, TIJ SELECT, ST1000, 4PH NOZZLE CLIP",
+      "leadTime": "2 Days",
+      "image": "",
+      "notes": "",
+      "warning": "",
+      "bomOrder": "64"
+    },
+    {
+      "id": "41246156",
+      "name": "ACCESSORY, TIJ SELECT, ST1000, 4PH SKI",
+      "productLine": "TIJ Select",
+      "category": "Accessories",
+      "subCategory": "Print Head Ski",
+      "subCategory2": "",
+      "specs": "ACCESSORY, TIJ SELECT, ST1000, 4PH SKI",
+      "leadTime": "2 Days",
+      "image": "",
+      "notes": "",
+      "warning": "",
+      "bomOrder": "65"
+    },
+    {
+      "id": "41245896",
+      "name": "ACCESSORY, TIJ SELECT, ST1000, ACCSY KIT",
+      "productLine": "TIJ Select",
+      "category": "Peripheral",
+      "subCategory": "",
+      "subCategory2": "",
+      "specs": "ACCESSORY, TIJ SELECT, ST1000, ACCSY KIT",
+      "leadTime": "2 Days",
+      "image": "",
+      "notes": "",
+      "warning": "",
+      "bomOrder": "80"
+    },
+    {
+      "id": "41245899",
+      "name": "ACCESSORY, TIJ SELECT, ST1000, ENCODER, KNURLED",
+      "productLine": "TIJ Select",
+      "category": "Peripheral",
+      "subCategory": "Encoder",
+      "subCategory2": "",
+      "specs": "ACCESSORY, TIJ SELECT, ST1000, ENCODER, KNURLED",
+      "leadTime": "2 Days",
+      "image": "",
+      "notes": "",
+      "warning": "",
+      "bomOrder": "61"
+    },
+    {
+      "id": "41245930",
+      "name": "ACCESSORY, TIJ SELECT, ST1000, ENCODER, URETHANE",
+      "productLine": "TIJ Select",
+      "category": "Peripheral",
+      "subCategory": "Encoder",
+      "subCategory2": "",
+      "specs": "ACCESSORY, TIJ SELECT, ST1000, ENCODER, URETHANE",
+      "leadTime": "2 Days",
+      "image": "",
+      "notes": "",
+      "warning": "",
+      "bomOrder": "61"
+    },
+    {
+      "id": "41245932",
+      "name": "ACCESSORY, TIJ SELECT, ST1000, PH MT",
+      "productLine": "TIJ Select",
+      "category": "Mounting",
+      "subCategory": "Print Head",
+      "subCategory2": "",
+      "specs": "ACCESSORY, TIJ SELECT, ST1000, PH MT",
+      "leadTime": "2 Days",
+      "image": "",
+      "notes": "",
+      "warning": "",
+      "bomOrder": "63"
+    },
+    {
+      "id": "41246838",
+      "name": "ACCESSORY, TIJ SELECT, ST1000, PH MTG BRKT",
+      "productLine": "TIJ Select",
+      "category": "Mounting",
+      "subCategory": "Print Head",
+      "subCategory2": "",
+      "specs": "ACCESSORY, TIJ SELECT, ST1000, PH MTG BRKT",
+      "leadTime": "2 Days",
+      "image": "",
+      "notes": "",
+      "warning": "",
+      "bomOrder": "63"
+    },
+    {
+      "id": "41245933",
+      "name": "ACCESSORY, TIJ SELECT, ST1000, PH SPRING MT",
+      "productLine": "TIJ Select",
+      "category": "Mounting",
+      "subCategory": "Print Head",
+      "subCategory2": "",
+      "specs": "ACCESSORY, TIJ SELECT, ST1000, PH SPRING MT",
+      "leadTime": "2 Days",
+      "image": "",
+      "notes": "",
+      "warning": "",
+      "bomOrder": "63"
+    },
+    {
+      "id": "41245937",
+      "name": "ACCESSORY, TIJ SELECT, ST1000, PRIMING KIT",
+      "productLine": "TIJ Select",
+      "category": "ST1000 System, Maintenance",
+      "subCategory": "Start Up",
+      "subCategory2": "",
+      "specs": "ACCESSORY, TIJ SELECT, ST1000, PRIMING KIT",
+      "leadTime": "2 Days",
+      "image": "",
+      "notes": "",
+      "warning": "",
+      "bomOrder": "66"
+    },
+    {
+      "id": "41245897",
+      "name": "ACCESSORY, TIJ SELECT, ST1000, SENSOR KIT",
+      "productLine": "TIJ Select",
+      "category": "Peripheral",
+      "subCategory": "Trigger",
+      "subCategory2": "",
+      "specs": "ACCESSORY, TIJ SELECT, ST1000, SENSOR KIT",
+      "leadTime": "2 Days",
+      "image": "",
+      "notes": "",
+      "warning": "",
+      "bomOrder": "61"
+    },
+    {
+      "id": "41245934",
+      "name": "ACCESSORY, TIJ SELECT, ST1000, ST1000 BENCH STAND",
+      "productLine": "TIJ Select",
+      "category": "Mounting",
+      "subCategory": "Stand",
+      "subCategory2": "",
+      "specs": "ACCESSORY, TIJ SELECT, ST1000, ST1000 BENCH STAND",
+      "leadTime": "2 Days",
+      "image": "",
+      "notes": "",
+      "warning": "",
+      "bomOrder": "74"
+    },
+    {
+      "id": "41245931",
+      "name": "ACCESSORY, TIJ SELECT, ST1000, STACK LIGHT",
+      "productLine": "TIJ Select",
+      "category": "Peripheral",
+      "subCategory": "Warning Light",
+      "subCategory2": "",
+      "specs": "ACCESSORY, TIJ SELECT, ST1000, STACK LIGHT",
+      "leadTime": "2 Days",
+      "image": "",
+      "notes": "",
+      "warning": "",
+      "bomOrder": "67"
+    },
+    {
+      "id": "41245935",
+      "name": "ACCESSORY, TIJ SELECT, ST1000, TECH WIPES, 150CT",
+      "productLine": "TIJ Select",
+      "category": "Maintenance",
+      "subCategory": "",
+      "subCategory2": "",
+      "specs": "ACCESSORY, TIJ SELECT, ST1000, TECH WIPES, 150CT",
+      "leadTime": "2 Days",
+      "image": "",
+      "notes": "",
+      "warning": "",
+      "bomOrder": "80"
+    },
+    {
+      "id": "41244642",
+      "name": "FLUID MANAGEMENT,TIJ SELECT,ST1000 IDS",
+      "productLine": "TIJ Select",
+      "category": "Maintenance",
+      "subCategory": "",
+      "subCategory2": "",
+      "specs": "FLUID MANAGEMENT,TIJ SELECT,ST1000 IDS",
+      "leadTime": "2 Days",
+      "image": "",
+      "notes": "",
+      "warning": "",
+      "bomOrder": "80"
+    },
+    {
+      "id": "71237189",
+      "name": "PRINTER,TIJ SELECT,ST1000,ST1022",
+      "productLine": "TIJ Select",
+      "category": "ST1000 System",
+      "subCategory": "",
+      "subCategory2": "",
+      "specs": "PRINTER,TIJ SELECT,ST1000,ST1022",
+      "leadTime": "2 Days",
+      "image": "",
+      "notes": "",
+      "warning": "",
+      "bomOrder": "2"
+    },
+    {
+      "id": "71237190",
+      "name": "PRINTER,TIJ SELECT,ST1000,ST1044",
+      "productLine": "TIJ Select",
+      "category": "ST1000 System",
+      "subCategory": "",
+      "subCategory2": "",
+      "specs": "PRINTER,TIJ SELECT,ST1000,ST1044",
+      "leadTime": "2 Days",
+      "image": "",
+      "notes": "",
+      "warning": "",
+      "bomOrder": "2"
+    },
+    {
+      "id": "71237191",
+      "name": "PRINTER,TIJ SELECT,ST1000,ST1088",
+      "productLine": "TIJ Select",
+      "category": "ST1000 System",
+      "subCategory": "",
+      "subCategory2": "",
+      "specs": "PRINTER,TIJ SELECT,ST1000,ST1088",
+      "leadTime": "2 Days",
+      "image": "",
+      "notes": "",
+      "warning": "",
+      "bomOrder": "2"
+    },
+    {
+      "id": "41244641",
+      "name": "PRINTHEAD,TIJ SELECT,ST1000 Add-on Printhead",
+      "productLine": "TIJ Select",
+      "category": "Accessories",
+      "subCategory": "Add-a-Head",
+      "subCategory2": "",
+      "specs": "PRINTHEAD,TIJ SELECT,ST1000 Add-on Printhead",
+      "leadTime": "2 Days",
+      "image": "",
+      "notes": "",
+      "warning": "",
+      "bomOrder": "63"
     }
   ],
   "rules": {
@@ -10283,6 +10605,7 @@
   },
   "sortOrder": {
     "productLines": [
+      "TIJ Select",
       "XIJ",
       "VIJ",
       "TIJ",
@@ -10400,6 +10723,15 @@
         "Communication",
         "Mounting",
         "Controller"
+      ],
+      "TIJ Select": [
+        "Controller",
+        "ST1000 System",
+        "Communication",
+        "Peripheral",
+        "Mounting",
+        "Accessories",
+        "Maintenance"
       ]
     },
     "subCategories": {
@@ -10864,6 +11196,17 @@
         ],
         "Controller": [
           "15\""
+        ]
+      },
+      "TIJ Select": {
+        "Communication": [
+          "Ethernet Cables",
+          "Ethernet Switch"
+        ],
+        "Peripheral": [
+          "Trigger",
+          "Encoder",
+          "Warning Light"
         ]
       }
     },
@@ -11719,6 +12062,7 @@
     "PIJ",
     "VIJ",
     "TIJ Core",
-    "XIJ"
+    "XIJ",
+    "TIJ Select"
   ]
 }

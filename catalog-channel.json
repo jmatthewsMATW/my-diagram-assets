@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
   "meta": {
-    "publishedAt": "2026-12-04T21:49:22.260Z",
-    "version": "2026.12.04-1549",
+    "publishedAt": "2026-12-09T18:05:15.343Z",
+    "version": "2026.12.09-1205",
     "audience": "channel"
   },
   "products": [
@@ -10244,6 +10244,76 @@
       "notes": "",
       "warning": "",
       "bomOrder": "63"
+    },
+    {
+      "id": "71237192",
+      "name": "NK,TIJ SELECT,STH-1000,BLK,QD",
+      "productLine": "TIJ Select",
+      "category": "Fluid",
+      "subCategory": "",
+      "subCategory2": "",
+      "specs": "",
+      "leadTime": "2 Days",
+      "bomOrder": "",
+      "warning": "",
+      "notes": "",
+      "image": "https://raw.githubusercontent.com/jmatthewsMATW/my-diagram-assets/main/assets/ST1000InkCartridge.png"
+    },
+    {
+      "id": "71237193",
+      "name": "INK,TIJ SELECT,STH-1000,BLK,775mL BULK",
+      "productLine": "TIJ Select",
+      "category": "Fluid",
+      "subCategory": "",
+      "subCategory2": "",
+      "specs": "",
+      "leadTime": "2 Days",
+      "bomOrder": "",
+      "warning": "",
+      "notes": "",
+      "image": "https://raw.githubusercontent.com/jmatthewsMATW/my-diagram-assets/main/assets/ST1000InkCartridge.png"
+    },
+    {
+      "id": "71238058",
+      "name": "\tINK,TIJ SELECT,STH-1100,BLK,QD, uR",
+      "productLine": "TIJ Select",
+      "category": "Fluid",
+      "subCategory": "",
+      "subCategory2": "",
+      "specs": "",
+      "leadTime": "2 Days",
+      "bomOrder": "",
+      "warning": "",
+      "notes": "",
+      "image": "https://raw.githubusercontent.com/jmatthewsMATW/my-diagram-assets/main/assets/ST1000InkCartridge.png"
+    },
+    {
+      "id": "71238059",
+      "name": "\tINK,TIJ SELECT,STH-1100,BLK,775mL BULK",
+      "productLine": "TIJ Select",
+      "category": "Fluid",
+      "subCategory": "",
+      "subCategory2": "",
+      "specs": "",
+      "leadTime": "2 Days",
+      "bomOrder": "",
+      "warning": "",
+      "notes": "",
+      "image": "https://raw.githubusercontent.com/jmatthewsMATW/my-diagram-assets/main/assets/ST1000InkCartridge.png"
+    },
+    {
+      "id": "41062209",
+      "name": "GATEWAY, AB PLC TO MPERIA",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Select",
+      "category": "Communication",
+      "subCategory": "Gateway",
+      "subCategory2": "",
+      "specs": "",
+      "leadTime": "2 Weeks",
+      "bomOrder": "40",
+      "warning": "",
+      "notes": "Includes: Wall Wort Power Supply, Crossover Ethernet cable, CD (software, instruction manual, ladder logix samples), USB Drive (MPERIA® Ethernet Gateway Instruction Manual, Command Protocol Manual, Two (2) tutorials)",
+      "image": "https://raw.githubusercontent.com/jmatthewsMATW/my-diagram-assets/main/assets/Gateway.png"
     }
   ],
   "rules": {

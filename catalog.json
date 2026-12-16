@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
   "meta": {
-    "publishedAt": "2026-12-09T18:05:15.343Z",
-    "version": "2026.12.09-1205",
+    "publishedAt": "2026-12-16T16:46:43.484Z",
+    "version": "2026.12.16-1046",
     "audience": "internal"
   },
   "products": [
@@ -16876,7 +16876,7 @@
     },
     {
       "id": "41245898",
-      "name": "ACCESSOR, TIJ SELECT, ST1000, MINI SENSR",
+      "name": "ST1000 printhead mounted sensor. Includes screws",
       "productLine": "TIJ Select",
       "category": "Peripheral",
       "subCategory": "Trigger",
@@ -16894,7 +16894,7 @@
     },
     {
       "id": "41246157",
-      "name": "ACCESSORY, TIJ SELECT, ST1000, 2PH NOZZLE CLIP",
+      "name": "ST1000 2 printhead stitched configuration nozzle clip",
       "productLine": "TIJ Select",
       "category": "Accessories",
       "subCategory": "Nozzle Clips",
@@ -16912,7 +16912,7 @@
     },
     {
       "id": "41246154",
-      "name": "ACCESSORY, TIJ SELECT, ST1000, 2PH SKI",
+      "name": "ST1000 2 printhead stitching ski",
       "productLine": "TIJ Select",
       "category": "Accessories",
       "subCategory": "Print Head Ski",
@@ -16930,7 +16930,7 @@
     },
     {
       "id": "41246159",
-      "name": "ACCESSORY, TIJ SELECT, ST1000, 3PH NOZZLE CLIP",
+      "name": "ST1000 3 printhead stitched configuration nozzle clip",
       "productLine": "TIJ Select",
       "category": "Accessories",
       "subCategory": "Nozzle Clips",
@@ -16948,7 +16948,7 @@
     },
     {
       "id": "41246155",
-      "name": "ACCESSORY, TIJ SELECT, ST1000, 3PH SKI",
+      "name": "ST1000 3 printhead stitching ski",
       "productLine": "TIJ Select",
       "category": "Accessories",
       "subCategory": "Print Head Ski",
@@ -16966,7 +16966,7 @@
     },
     {
       "id": "41246220",
-      "name": "ACCESSORY, TIJ SELECT, ST1000, 4PH NOZZLE CLIP",
+      "name": "ST1000 4 printhead stitched configuration nozzle clip",
       "productLine": "TIJ Select",
       "category": "Accessories",
       "subCategory": "Nozzle Clips",
@@ -16984,7 +16984,7 @@
     },
     {
       "id": "41246156",
-      "name": "ACCESSORY, TIJ SELECT, ST1000, 4PH SKI",
+      "name": "ST1000 4 printhead stitching ski",
       "productLine": "TIJ Select",
       "category": "Accessories",
       "subCategory": "Print Head Ski",
@@ -17020,7 +17020,7 @@
     },
     {
       "id": "41245899",
-      "name": "ACCESSORY, TIJ SELECT, ST1000, ENCODER, KNURLED",
+      "name": "ST1000 encoder, aluminum wheel",
       "productLine": "TIJ Select",
       "category": "Peripheral",
       "subCategory": "Encoder",
@@ -17038,7 +17038,7 @@
     },
     {
       "id": "41245930",
-      "name": "ACCESSORY, TIJ SELECT, ST1000, ENCODER, URETHANE",
+      "name": "ST1000 encoder, urethane wheel",
       "productLine": "TIJ Select",
       "category": "Peripheral",
       "subCategory": "Encoder",
@@ -17056,7 +17056,7 @@
     },
     {
       "id": "41245932",
-      "name": "ACCESSORY, TIJ SELECT, ST1000, PH MT",
+      "name": "ST1000 printhead mounting kit. Includes 80/20, handles to move mounting, printhead flat mounting plate.",
       "productLine": "TIJ Select",
       "category": "Mounting",
       "subCategory": "Print Head",
@@ -17074,7 +17074,7 @@
     },
     {
       "id": "41246838",
-      "name": "ACCESSORY, TIJ SELECT, ST1000, PH MTG BRKT",
+      "name": "ST1000 printhead flat mounting plate. Supports 1 - 4 printheads.",
       "productLine": "TIJ Select",
       "category": "Mounting",
       "subCategory": "Print Head",
@@ -17092,7 +17092,7 @@
     },
     {
       "id": "41245933",
-      "name": "ACCESSORY, TIJ SELECT, ST1000, PH SPRING MT",
+      "name": "ST1000 printhead spring mount. Does not include 80/20 mounting.",
       "productLine": "TIJ Select",
       "category": "Mounting",
       "subCategory": "Print Head",
@@ -17110,7 +17110,7 @@
     },
     {
       "id": "41245937",
-      "name": "ACCESSORY, TIJ SELECT, ST1000, PRIMING KIT",
+      "name": "ST1000 priming kit, includes syringes, priming cap, etc.",
       "productLine": "TIJ Select",
       "category": "ST1000 System, Maintenance",
       "subCategory": "Start Up",
@@ -17128,7 +17128,7 @@
     },
     {
       "id": "41245897",
-      "name": "ACCESSORY, TIJ SELECT, ST1000, SENSOR KIT",
+      "name": "ST1000 production line mounted sensor. Includes bracket",
       "productLine": "TIJ Select",
       "category": "Peripheral",
       "subCategory": "Trigger",
@@ -17146,7 +17146,7 @@
     },
     {
       "id": "41245934",
-      "name": "ACCESSORY, TIJ SELECT, ST1000, ST1000 BENCH STAND",
+      "name": "ST1000 bench stand. Supports IDS only.",
       "productLine": "TIJ Select",
       "category": "Mounting",
       "subCategory": "Stand",
@@ -17164,7 +17164,7 @@
     },
     {
       "id": "41245931",
-      "name": "ACCESSORY, TIJ SELECT, ST1000, STACK LIGHT",
+      "name": "ST1000 stack light",
       "productLine": "TIJ Select",
       "category": "Peripheral",
       "subCategory": "Warning Light",
@@ -17182,7 +17182,7 @@
     },
     {
       "id": "41245935",
-      "name": "ACCESSORY, TIJ SELECT, ST1000, TECH WIPES, 150CT",
+      "name": "ST1000 cartridge wipes. MUST BE USED FOR ST1000.",
       "productLine": "TIJ Select",
       "category": "Maintenance",
       "subCategory": "",
@@ -17200,7 +17200,7 @@
     },
     {
       "id": "41244642",
-      "name": "FLUID MANAGEMENT,TIJ SELECT,ST1000 IDS",
+      "name": "ST1000 separate ink delivery system. NO PRINTHEADS OR UMBILICALS INCLUDED.",
       "productLine": "TIJ Select",
       "category": "Maintenance",
       "subCategory": "",
@@ -17218,7 +17218,7 @@
     },
     {
       "id": "71237189",
-      "name": "PRINTER,TIJ SELECT,ST1000,ST1022",
+      "name": "ST1000 System, 1 printhead. Includes IDS, umbilical, printhead, and 1 printhead ski and nozzle cover. Also includes tech wipes and priming kit",
       "productLine": "TIJ Select",
       "category": "ST1000 System",
       "subCategory": "",
@@ -17236,7 +17236,7 @@
     },
     {
       "id": "71237190",
-      "name": "PRINTER,TIJ SELECT,ST1000,ST1044",
+      "name": "ST1000 System, 2 printheads. Includes IDS, umbilical, printheads, and QTY(2), 1-printhead ski and nozzle covers",
       "productLine": "TIJ Select",
       "category": "ST1000 System",
       "subCategory": "",
@@ -17254,7 +17254,7 @@
     },
     {
       "id": "71237191",
-      "name": "PRINTER,TIJ SELECT,ST1000,ST1088",
+      "name": "ST1000 System, 4 printheads. Includes IDS, umbilical, printheads, and QTY(4), 1-printhead ski and nozzle covers",
       "productLine": "TIJ Select",
       "category": "ST1000 System",
       "subCategory": "",
@@ -17272,7 +17272,7 @@
     },
     {
       "id": "41244641",
-      "name": "PRINTHEAD,TIJ SELECT,ST1000 Add-on Printhead",
+      "name": "ST1000 separate printhead with umbilical. To be used for repairs, spares, or for 3-printhead system configurations",
       "productLine": "TIJ Select",
       "category": "Accessories",
       "subCategory": "Add-a-Head",
@@ -17291,9 +17291,9 @@
     {
       "id": "71237192",
       "priceBookEntryId": "",
-      "name": "NK,TIJ SELECT,STH-1000,BLK,QD",
+      "name": "STH-1000 ink - QD cartridge. 1 Cartridge needed for each printhead",
       "productLine": "TIJ Select",
-      "category": "Fluid",
+      "category": "System, Maintenance",
       "subCategory": "",
       "subCategory2": "",
       "specs": "",
@@ -17308,7 +17308,7 @@
     {
       "id": "71237193",
       "priceBookEntryId": "",
-      "name": "INK,TIJ SELECT,STH-1000,BLK,775mL BULK",
+      "name": "STH-1000 ink - bulk ink cartridge. 1 bulk ink cartridge needed for each IDS.",
       "productLine": "TIJ Select",
       "category": "Fluid",
       "subCategory": "",
@@ -17325,9 +17325,9 @@
     {
       "id": "71238058",
       "priceBookEntryId": "",
-      "name": "\tINK,TIJ SELECT,STH-1100,BLK,QD, uR",
+      "name": "STH-1100 ink - QD cartridge. Ink for lumber application. 1 Cartridge needed for each printhead",
       "productLine": "TIJ Select",
-      "category": "Fluid",
+      "category": "System, Maintenance",
       "subCategory": "",
       "subCategory2": "",
       "specs": "",
@@ -17342,7 +17342,7 @@
     {
       "id": "71238059",
       "priceBookEntryId": "",
-      "name": "\tINK,TIJ SELECT,STH-1100,BLK,775mL BULK",
+      "name": "STH-1100 ink - bulk ink cartridge. Ink for lumber application. 1 bulk ink cartridge needed for each IDS.",
       "productLine": "TIJ Select",
       "category": "Fluid",
       "subCategory": "",

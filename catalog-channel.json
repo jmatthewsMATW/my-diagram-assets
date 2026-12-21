@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
   "meta": {
-    "publishedAt": "2026-12-16T16:56:03.920Z",
-    "version": "2026.12.16-1056",
+    "publishedAt": "2026-12-21T17:45:47.537Z",
+    "version": "2026.12.21-1145",
     "audience": "channel"
   },
   "products": [
@@ -919,7 +919,7 @@
     {
       "id": "41216023",
       "name": "MPERIA® OEM Advanced",
-      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ, TIJ Select",
+      "productLine": "CO2 Configurable, CO2 Standard, Fiber Film, Fiber Laser, TIJ, PIJ, UV Laser, VIJ, XIJ",
       "category": "Controller",
       "subCategory": "OEM",
       "subCategory2": "",
@@ -10587,6 +10587,7 @@
       }
     }
   ],
+  "supportRules": [],
   "templates": [
     {
       "id": "T1791982400810",

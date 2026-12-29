@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
   "meta": {
-    "publishedAt": "2026-12-29T21:09:57.238Z",
-    "version": "2026.12.29-1509",
+    "publishedAt": "2026-12-29T23:50:19.739Z",
+    "version": "2026.12.29-1750",
     "audience": "internal"
   },
   "products": [
@@ -17997,24 +17997,6 @@
       "internalNotes": ""
     },
     {
-      "id": "41245896",
-      "name": "ACCESSORY, TIJ SELECT, ST1000, ACCSY KIT",
-      "productLine": "TIJ Select",
-      "category": "Peripheral",
-      "subCategory": "",
-      "subCategory2": "",
-      "specs": "ACCESSORY, TIJ SELECT, ST1000, ACCSY KIT",
-      "price": "850",
-      "leadTime": "2 Days",
-      "image": "",
-      "notes": "",
-      "warning": "",
-      "bomOrder": "80",
-      "priceBookEntryId": "",
-      "sapLevel3": "TIJ Select",
-      "internalNotes": ""
-    },
-    {
       "id": "41245899",
       "name": "ACCESSORY, TIJ SELECT, ST1000, ENCODER, KNURLED",
       "productLine": "TIJ Select",
@@ -18423,12 +18405,8 @@
       "41057666": [
         {
           "id": "41039350",
-          "alts": [
-            "41039351"
-          ],
           "qty": 1,
-          "message": "Required",
-          "perUnit": true
+          "message": "Required"
         }
       ],
       "41060929": [
@@ -18529,67 +18507,6 @@
   },
   "capacityRules": [
     {
-      "id": "CR1798576332457",
-      "name": "V-Link Module",
-      "providerId": "41044911",
-      "altProviderIds": [
-        "41214508"
-      ],
-      "capacity": 32,
-      "unit": "valves",
-      "message": "",
-      "splittable": false,
-      "consumers": {
-        "41038227": 7,
-        "41038228": 7,
-        "41038229": 7,
-        "41038230": 7,
-        "41038231": 7,
-        "41038232": 7,
-        "41038233": 7,
-        "41038235": 7,
-        "41038236": 7,
-        "41038237": 16,
-        "41038238": 16,
-        "41038239": 16,
-        "41038240": 16,
-        "41038241": 16,
-        "41038242": 16,
-        "41038243": 16,
-        "41038244": 16,
-        "41038245": 16,
-        "41038246": 32,
-        "41038247": 32,
-        "41038248": 32,
-        "41038249": 32,
-        "41038250": 32,
-        "41038251": 32,
-        "41038252": 32,
-        "41038253": 32,
-        "41038254": 32,
-        "41039595": 7,
-        "41039598": 7,
-        "41039599": 7,
-        "41039601": 16,
-        "41039602": 16,
-        "41039604": 16,
-        "41039606": 16,
-        "41039608": 32,
-        "41039609": 32,
-        "41039611": 32,
-        "41039612": 32,
-        "41039614": 7,
-        "41039617": 7,
-        "41039618": 16,
-        "41039619": 16,
-        "41039620": 32,
-        "41039621": 32,
-        "41039622": 7,
-        "41039627": 16,
-        "41039630": 32
-      }
-    },
-    {
       "id": "CR1794945419907",
       "name": "Ethernet Power",
       "providerId": "41039352",
@@ -18604,7 +18521,260 @@
       }
     }
   ],
-  "supportRules": [],
+  "supportRules": [
+    {
+      "id": "SR1798041861414206",
+      "name": "",
+      "message": "",
+      "providerId": "41044911",
+      "items": {
+        "41038227": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41038228": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41038229": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41038230": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41038231": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41038232": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41038233": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41038235": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41038236": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41038237": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41038238": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41038239": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41038240": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41038241": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41038242": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41038243": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41038244": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41038245": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41038246": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41038247": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41038248": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41038249": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41038250": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41038251": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41038252": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41038253": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41038254": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41039595": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41039598": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41039599": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41039601": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41039602": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41039604": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41039606": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41039608": {
+          "upTo": 1,
+          "max": 0,
+          "others": null
+        },
+        "41039609": {
+          "upTo": 1,
+          "max": 0,
+          "others": null
+        },
+        "41039611": {
+          "upTo": 1,
+          "max": 0,
+          "others": null
+        },
+        "41039612": {
+          "upTo": 1,
+          "max": 0,
+          "others": null
+        },
+        "41039614": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41039617": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41039618": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41039619": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41039620": {
+          "upTo": 1,
+          "max": 0,
+          "others": null
+        },
+        "41039621": {
+          "upTo": 1,
+          "max": 0,
+          "others": null
+        },
+        "41039622": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41039627": {
+          "upTo": 2,
+          "max": 0,
+          "others": null
+        },
+        "41039630": {
+          "upTo": 1,
+          "max": 0,
+          "others": null
+        }
+      },
+      "fixes": [
+        {
+          "id": "41044911",
+          "adds": 1,
+          "set": 1,
+          "mode": "add",
+          "direct": 1
+        }
+      ]
+    }
+  ],
   "templates": [
     {
       "id": "T1791982400810",
@@ -18713,7 +18883,7 @@
   ],
   "settings": {
     "imageBaseUrl": "https://raw.githubusercontent.com/jmatthewsMATW/my-diagram-assets/main/assets/",
-    "imageExtension": ".png",
+    "imageExtension": ".webp",
     "defaultTerms": "Net 30 days",
     "quoteExpirationDays": 30
   },
@@ -20328,40 +20498,6 @@
       {
         "label": "Stand",
         "productId": "41038867"
-      }
-    ],
-    "TIJ Select": [
-      {
-        "label": "Controller",
-        "productId": "41204972"
-      },
-      {
-        "label": "IDS System",
-        "productId": "71237190"
-      },
-      {
-        "label": "Cartridge",
-        "productId": "71237192"
-      },
-      {
-        "label": "Printhead Skis",
-        "productId": "41246157"
-      },
-      {
-        "label": "Trigger",
-        "productId": "41245898"
-      },
-      {
-        "label": "Encoder",
-        "productId": "41245930"
-      },
-      {
-        "label": "Mounting",
-        "productId": "41245932"
-      },
-      {
-        "label": "Fluid",
-        "productId": "71237193"
       }
     ]
   },

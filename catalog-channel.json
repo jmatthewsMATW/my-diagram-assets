@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
   "meta": {
-    "publishedAt": "2026-12-29T19:07:09.960Z",
-    "version": "2026.12.29-1307",
+    "publishedAt": "2026-12-29T19:39:10.964Z",
+    "version": "2026.12.29-1339",
     "audience": "channel"
   },
   "products": [
@@ -872,7 +872,10 @@
       "specs": "CONTROLLER,MPERIA™,ENCL,STD,W/O E SWITCH",
       "image": "",
       "warning": "",
-      "notes": "Includes power supply"
+      "notes": "Includes power supply",
+      "includes": {
+        "41039352": 1
+      }
     },
     {
       "id": "41204972",
